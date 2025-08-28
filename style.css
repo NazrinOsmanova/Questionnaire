@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: "Montserrat", sans-serif;
+}
+
+button,
+label {
+    cursor: pointer;
+}
+
+body {
+    padding: 10px;
+    background-color: rgb(237, 244, 244);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+main {
+    width: 63%;
+    background-color: white;
+    height: 90vh;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    border-radius: 20px;
+}
+
+main section:first-child {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+main section:first-child img {
+    width: 85px;
+}
+
+main section:nth-child(2) p {
+    font-size: 30px;
+    font-weight: 500;
+}
+
+main section:nth-child(2) span {
+    font-weight: 500;
+    color: gray;
+    font-size: 13px;
+    display: block;
+    margin-top: 50px;
+}
+
+main section:nth-child(2) .answers .answer {
+    border-radius: 20px;
+    border: 1px solid gray;
+    padding: 10px;
+    cursor: pointer;
+    margin: 0px 10px 10px 0px;
+    background-color: white;
+    font-size: 17px;
+    font-weight: 500;
+    color: gray;
+}
+
+main section:last-child .line {
+    width: 100%;
+    background-color: gainsboro;
+    height: 5px;
+    border-radius: 10px;
+}
+
+main section:last-child .line div {
+    background-color: rgb(32, 32, 189);
+    border-radius: 10px;
+    height: 5px;
+}
+
+main section:last-child .buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+main section:last-child .buttons button {
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 15px;
+    background-color: white;
+    border: 1px solid gray;
+    transition: 0.1s;
+}
+
+main section:last-child .buttons button:hover {
+    background-color: rgb(234, 231, 231);
+    transition: 0.1s;
+}
+
+.clicked {
+    background-color: black !important;
+    color: white !important;
+}
+
+.answers {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.answers label {
+    border-radius: 20px;
+    border: 1px solid gray;
+    padding: 10px;
+    cursor: pointer;
+    margin: 0px 10px 10px 0px;
+    background-color: white;
+    font-size: 17px;
+    font-weight: 500;
+    color: gray;
+}
+
+main section:nth-child(2) .answers button:hover {
+    background-color: rgb(234, 231, 231);
+    transition: 0.3s;
+}
+
+main section:nth-child(2) .answers {
+    margin: 40px 0px 10px;
+}
+
+main section:nth-child(2) .answers button {
+    transition: 0.3s;
+    padding: 10px;
+    border-radius: 20px;
+    background-color: white;
+    border: 1px solid gainsboro;
+    margin: 0px 10px 10px 0px;
+    font-size: 15px;
+    font-weight: 500;
+    color: rgb(74, 73, 73);
+}
+
+input {
+    padding: 10px;
+    border-radius: 20px;
+    background-color: white;
+    border: 1px solid gray;
+    margin-top: 30px;
+    width: 65%;
+}
+
+@media (max-width: 1200px) {
+    input {
+        width: 85%;
+    }
+}
+
+@media (max-width: 1000px) {
+    main {
+        width: 80%;
+    }
+
+    main section:nth-child(2) p {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 750px) {
+    main {
+        width: 90%;
+    }
+}
+
+@media (max-width: 600px) {
+    main section:first-child p {
+        font-size: 15px;
+    }
+}
